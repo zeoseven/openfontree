@@ -119,11 +119,6 @@
         "alias": []
     },
     {
-        "id": 114,
-        "name": "逐浪萌芽字",
-        "alias": []
-    },
-    {
         "id": 115,
         "name": "舟游黑",
         "alias": []
@@ -451,11 +446,6 @@
             "Isego",
             "異世ゴ"
         ]
-    },
-    {
-        "id": 181,
-        "name": "未来圆 SC",
-        "alias": []
     },
     {
         "id": 182,
@@ -1120,6 +1110,14 @@
         "alias": [
             "遊趣體",
             "Child Fun Sans"
+        ]
+    },
+    {
+        "id": "219-1",
+        "name": "游趣体 TC",
+        "alias": [
+            "遊趣體 TC",
+            "Child Fun Sans TC"
         ]
     },
     {
@@ -1990,9 +1988,9 @@
     },
     {
         "id": 2337,
-        "name": "辰芯像素体 10x12",
+        "name": "小莉电芯黑 10x12",
         "alias": [
-            "辰芯像素體 10x12",
+            "小莉電芯黑 10x12",
             "Liora Chip 10x12"
         ]
     },
@@ -2442,9 +2440,78 @@
         ]
     },
     {
+        "id": 2417,
+        "name": "Gravity",
+        "alias": []
+    },
+    {
+        "id": 2418,
+        "name": "Minecraft Font",
+        "alias": []
+    },
+    {
+        "id": 2419,
+        "name": "怪闻书 (怪聞書)",
+        "alias": []
+    },
+    {
         "id": 242,
         "name": "小可奶酪体",
         "alias": []
+    },
+    {
+        "id": 2420,
+        "name": "Source Sans",
+        "alias": []
+    },
+    {
+        "id": 2421,
+        "name": "Source Serif",
+        "alias": []
+    },
+    {
+        "id": 2422,
+        "name": "Source Code Pro",
+        "alias": []
+    },
+    {
+        "id": 2423,
+        "name": "Cantarell",
+        "alias": []
+    },
+    {
+        "id": 2424,
+        "name": "霞鹜篆书",
+        "alias": [
+            "LXGW Seal"
+        ]
+    },
+    {
+        "id": 2425,
+        "name": "Baekmuk Batang",
+        "alias": []
+    },
+    {
+        "id": 2426,
+        "name": "Baekmuk Dotum",
+        "alias": []
+    },
+    {
+        "id": 2427,
+        "name": "Baekmuk Gulim",
+        "alias": []
+    },
+    {
+        "id": 2428,
+        "name": "Baekmuk Hline",
+        "alias": []
+    },
+    {
+        "id": 2429,
+        "name": "游趣体 Code",
+        "alias": [
+            "Child Fun Sans Code"
+        ]
     },
     {
         "id": 243,
@@ -2454,10 +2521,77 @@
         ]
     },
     {
+        "id": 2430,
+        "name": "喵咛狗爬黑",
+        "alias": []
+    },
+    {
+        "id": 2431,
+        "name": "Paperlokyung",
+        "alias": []
+    },
+    {
+        "id": 2432,
+        "name": "馆阁楷",
+        "alias": [
+            "館閣楷",
+            "GuanGe Kai"
+        ]
+    },
+    {
+        "id": 2433,
+        "name": "馆阁楷 B",
+        "alias": [
+            "館閣楷 B",
+            "GuanGe Kai B"
+        ]
+    },
+    {
+        "id": 2434,
+        "name": "馆阁楷 C",
+        "alias": [
+            "館閣楷 C",
+            "GuanGe Kai C"
+        ]
+    },
+    {
+        "id": 2435,
+        "name": "Judou Mono UD",
+        "alias": []
+    },
+    {
+        "id": 2436,
+        "name": "Judou Mono UD FCM",
+        "alias": []
+    },
+    {
+        "id": 2437,
+        "name": "Satoma Sans",
+        "alias": []
+    },
+    {
+        "id": 2438,
+        "name": "Nini Sans",
+        "alias": []
+    },
+    {
+        "id": 2439,
+        "name": "Nini Mono",
+        "alias": []
+    },
+    {
         "id": 244,
         "name": "秋水書体 (秋水书体)",
         "alias": [
             "QiushuiShotai"
+        ]
+    },
+    {
+        "id": 2440,
+        "name": "喵块体",
+        "alias": [
+            "NyanBlockFont",
+            "喵塊體"
         ]
     },
     {
@@ -7130,11 +7264,6 @@
         "alias": []
     },
     {
-        "id": "fj",
-        "name": "Giphurs SC",
-        "alias": []
-    },
-    {
         "id": "fk",
         "name": "Lexica Ultralegible",
         "alias": []
@@ -7327,6 +7456,11 @@
     {
         "id": "gv",
         "name": "Zilla Slab Highlight",
+        "alias": []
+    },
+    {
+        "id": "gva",
+        "name": "Zilla Slab",
         "alias": []
     },
     {
