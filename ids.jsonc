@@ -531,6 +531,13 @@
         ]
     },
     {
+        "id": "2-1",
+        "name": "霞鹜臻楷 Slab",
+        "alias": [
+            "LXGW ZhenKai Slab"
+        ]
+    },
+    {
         "id": 20,
         "name": "香萃自在舒畅黑",
         "alias": [
@@ -2347,7 +2354,7 @@
     },
     {
         "id": 2400,
-        "name": "源萃ゴシック (源萃哥特体)",
+        "name": "源萃ゴシック (源萃黑体)",
         "alias": [
             "GenZui Sans"
         ]
@@ -2595,10 +2602,100 @@
         ]
     },
     {
+        "id": 2441,
+        "name": "Allo",
+        "alias": []
+    },
+    {
+        "id": 2442,
+        "name": "Geist Serif",
+        "alias": []
+    },
+    {
+        "id": 2443,
+        "name": "典迹新矩",
+        "alias": [
+            "Monu News"
+        ]
+    },
+    {
+        "id": 2444,
+        "name": "Katagami Sans",
+        "alias": []
+    },
+    {
+        "id": 2445,
+        "name": "Katagami Text",
+        "alias": []
+    },
+    {
+        "id": 2446,
+        "name": "Katagami Serif",
+        "alias": []
+    },
+    {
+        "id": 2447,
+        "name": "Katagami Round",
+        "alias": []
+    },
+    {
+        "id": 2448,
+        "name": "Katagami Mono",
+        "alias": []
+    },
+    {
+        "id": 2449,
+        "name": "Katagami CJK",
+        "alias": []
+    },
+    {
         "id": 245,
         "name": "秋水書体 (秋水书体) Bright",
         "alias": [
             "QiushuiShotai Bright"
+        ]
+    },
+    {
+        "id": 2450,
+        "name": "精简像素体 10",
+        "alias": [
+            "ConcisePixel 10"
+        ]
+    },
+    {
+        "id": 2451,
+        "name": "戏墨彩 SC",
+        "alias": [
+            "Xi Mo Cai SC"
+        ]
+    },
+    {
+        "id": 2452,
+        "name": "戏墨扁舟体",
+        "alias": [
+            "XiMo BianZhou Ti"
+        ]
+    },
+    {
+        "id": 2453,
+        "name": "Leon Sans",
+        "alias": []
+    },
+    {
+        "id": 2454,
+        "name": "Redaction",
+        "alias": []
+    },
+    {
+        "id": 2455,
+        "name": "Redaction Pixel",
+        "alias": []
+    },
+    {
+        "id": 2456,
+        "name": "未来饼黑",
+        "alias": [
+            "Glow Monu"
         ]
     },
     {
@@ -3541,11 +3638,6 @@
         "alias": [
             "TRWUD Mincho"
         ]
-    },
-    {
-        "id": 418,
-        "name": "Zhudou Sans 煮豆黑体",
-        "alias": []
     },
     {
         "id": 419,
