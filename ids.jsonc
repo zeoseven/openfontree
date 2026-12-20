@@ -2663,6 +2663,13 @@
         ]
     },
     {
+        "id": "2450-1",
+        "name": "精简像素体 12",
+        "alias": [
+            "ConcisePixel 12"
+        ]
+    },
+    {
         "id": 2451,
         "name": "戏墨彩 SC",
         "alias": [
@@ -2699,8 +2706,123 @@
         ]
     },
     {
+        "id": 2457,
+        "name": "Medio",
+        "alias": []
+    },
+    {
+        "id": 2458,
+        "name": "Penna",
+        "alias": []
+    },
+    {
+        "id": 2459,
+        "name": "Eunomia",
+        "alias": []
+    },
+    {
         "id": 246,
         "name": "GenEi LateGo (源暎漫画体)",
+        "alias": []
+    },
+    {
+        "id": 2460,
+        "name": "Seshat",
+        "alias": []
+    },
+    {
+        "id": 2461,
+        "name": "Ferrum",
+        "alias": []
+    },
+    {
+        "id": 2462,
+        "name": "Libre Clarendon",
+        "alias": []
+    },
+    {
+        "id": 2463,
+        "name": "Libre Franklin",
+        "alias": []
+    },
+    {
+        "id": 2464,
+        "name": "Libre Bodoni",
+        "alias": []
+    },
+    {
+        "id": 2465,
+        "name": "Libre Baskerville",
+        "alias": []
+    },
+    {
+        "id": 2466,
+        "name": "Playfair",
+        "alias": []
+    },
+    {
+        "id": 2467,
+        "name": "Homecomputer - Sixtyfour",
+        "alias": []
+    },
+    {
+        "id": 2468,
+        "name": "Homecomputer - Workbench",
+        "alias": []
+    },
+    {
+        "id": 2469,
+        "name": "字魂焦绿猫体",
+        "alias": []
+    },
+    {
+        "id": 2470,
+        "name": "Tektur",
+        "alias": []
+    },
+    {
+        "id": 2471,
+        "name": "Odibee Sans",
+        "alias": []
+    },
+    {
+        "id": 2472,
+        "name": "Planetaire Mono Text",
+        "alias": []
+    },
+    {
+        "id": 2473,
+        "name": "ストローク G",
+        "alias": []
+    },
+    {
+        "id": 2474,
+        "name": "シロフク G",
+        "alias": []
+    },
+    {
+        "id": 2475,
+        "name": "カットガラス G",
+        "alias": []
+    },
+    {
+        "id": 2476,
+        "name": "コロージョン G",
+        "alias": []
+    },
+    {
+        "id": 2477,
+        "name": "ダストデビル M",
+        "alias": []
+    },
+    {
+        "id": 2478,
+        "name": "コロージョン M",
+        "alias": []
+    },
+    {
+        "id": 2479,
+        "name": "ボトムズ G",
         "alias": []
     },
     {
@@ -2709,8 +2831,70 @@
         "alias": []
     },
     {
+        "id": 2480,
+        "name": "ボトムズ特太 G",
+        "alias": []
+    },
+    {
+        "id": 2481,
+        "name": "NNV Khai",
+        "alias": []
+    },
+    {
+        "id": 2482,
+        "name": "NNV Giao Khoa",
+        "alias": []
+    },
+    {
+        "id": 2483,
+        "name": "NNV Hanh",
+        "alias": []
+    },
+    {
+        "id": 2484,
+        "name": "NNV Lenh Nom",
+        "alias": []
+    },
+    {
+        "id": 2485,
+        "name": "NNV Thao",
+        "alias": []
+    },
+    {
+        "id": 2486,
+        "name": "NNV Trien",
+        "alias": []
+    },
+    {
+        "id": 2487,
+        "name": "一粟印泥",
+        "alias": [
+            "Yisu Yinni"
+        ]
+    },
+    {
+        "id": 2488,
+        "name": "一粟画沙",
+        "alias": [
+            "一粟畫沙",
+            "Yisu Huasha"
+        ]
+    },
+    {
+        "id": 2489,
+        "name": "一粟漏痕",
+        "alias": [
+            "Yisu Louhen"
+        ]
+    },
+    {
         "id": 249,
         "name": "Long Cang 有字库龙藏体",
+        "alias": []
+    },
+    {
+        "id": 2490,
+        "name": "素材集市社会体",
         "alias": []
     },
     {
@@ -3304,7 +3488,8 @@
         "id": 36,
         "name": "全字库正楷体",
         "alias": [
-            "全字庫楷體"
+            "全字庫楷體",
+            "TW Kai"
         ]
     },
     {
@@ -5189,7 +5374,7 @@
         "id": 72,
         "name": "志莽行书",
         "alias": [
-            "ZhiMangXing"
+            "Zhi Mang Xing"
         ]
     },
     {
